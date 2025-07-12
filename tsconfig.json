@@ -1,0 +1,9 @@
+{
+  // 项目 TypeScript 根配置文件，采用项目引用方式组织
+  "files": [],
+  // 引用前端应用和 Node 配置
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}

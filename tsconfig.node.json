@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+
+    // 指定 TypeScript 增量编译的缓存文件路径
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+
+    // 目标 ECMAScript 版本
+    "target": "ES2023",
+    // 编译时包含的库文件
+    "lib": ["ES2023"],
+    // 指定模块系统
+    "module": "ESNext",
+    // 跳过库文件类型检查，加快编译速度
+    "skipLibCheck": true,
+
+    /* Bundler mode 配置 */
+    // 使用打包工具友好的模块解析方式
+    "moduleResolution": "bundler",
+    // 允许导入带有 .ts 扩展名的模块
+    "allowImportingTsExtensions": true,
+    // 保留 import/export 的原始语法
+    "verbatimModuleSyntax": true,
+    // 强制所有文件都作为模块处理
+    "moduleDetection": "force",
+    // 不生成输出文件（仅做类型检查）
+    "noEmit": true,
+
+    /* 代码规范与检查 */
+    // 启用所有严格类型检查选项
+    "strict": true,
+    // 检查未使用的局部变量
+    "noUnusedLocals": true,
+    // 检查未使用的函数参数
+    "noUnusedParameters": true,
+    // 仅允许可擦除语法
+    "erasableSyntaxOnly": true,
+    // 检查 switch 语句中的 fallthrough
+    "noFallthroughCasesInSwitch": true,
+    // 检查未受控副作用的导入
+    "noUncheckedSideEffectImports": true
+  },
+  // 包含用于 Node 相关配置的入口文件
+  "include": ["vite.config.ts"]
+}

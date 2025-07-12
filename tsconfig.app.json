@@ -1,0 +1,24 @@
+{
+  // 继承 Vue 官方推荐的 DOM 环境 tsconfig 配置
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "compilerOptions": {
+    // 指定 TypeScript 增量编译的缓存文件路径
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+
+    /* 代码规范与检查 */
+    // 启用所有严格类型检查选项
+    "strict": true,
+    // 检查未使用的局部变量
+    "noUnusedLocals": true,
+    // 检查未使用的函数参数
+    "noUnusedParameters": true,
+    // 仅允许可擦除语法
+    "erasableSyntaxOnly": true,
+    // 检查 switch 语句中的 fallthrough
+    "noFallthroughCasesInSwitch": true,
+    // 检查未受控副作用的导入
+    "noUncheckedSideEffectImports": true
+  },
+  // 包含 src 目录下所有 ts/tsx/vue 文件
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.vue"]
+}
