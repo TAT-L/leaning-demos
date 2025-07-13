@@ -3,7 +3,8 @@
 const demos = [
     { name: '基础表单', path: '/demo/form' },
     { name: '自定义指令', path: '/demo/directive' },
-    { name: '组合式 API 示例', path: '/demo/composition' }
+    { name: '组合式 API 示例', path: '/demo/composition' },
+    { name: '代码风格 Demo', path: '/demo/codeStyle' }
     // 可继续添加更多 demo
 ];
 </script>

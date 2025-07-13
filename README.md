@@ -1,6 +1,7 @@
 # LearningDome
 
-本项目是一个基于 **Vue3 + TypeScript + Vite + Webpack** 的学习型 Demo 展示平台，旨在记录和分享前端学习过程中的各种实践案例。
+本项目是一个基于 **Vue3 + TypeScript + Vite ** 的学习型 Demo 展示平台，旨在记录和分享前端学习过程中的各种实践案例。
+帮助面试准备
 
 ## 特性
 
@@ -24,6 +25,16 @@ npm run dev
 -   `src/views/demo/`：各类 Demo 示例页面
 -   `src/components/DemoList.vue`：Demo 列表组件
 -   `src/router/index.ts`：路由配置
+
+### 代码风格管理实现说明
+
+本项目集成了 Prettier（代码格式化）、ESLint（代码规范检查）以及 Git Hook（提交前自动检查），实现流程如下：
+
+1. **Prettier** 统一代码格式，自动处理缩进、引号、分号等风格问题。
+2. **ESLint** 检查并修复潜在的代码规范和语法问题，支持 Vue3 + TypeScript。
+3. **Git Hook**（husky + lint-staged）在每次 git commit 前自动运行 ESLint 和 Prettier，保证提交代码风格一致、无低级错误。
+
+开发者只需正常开发，提交时会自动触发检查和修复，无需手动执行格式化命令。
 
 ## 后续扩展
 
