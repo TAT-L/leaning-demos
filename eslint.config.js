@@ -14,6 +14,7 @@ export default defineConfig([
     files: ['**/*.{ts,js,vue}'],
     rules: {
       '@typescript-eslint/naming-convention': [
+        //常量必须大写且用下划线分隔
         'error',
         {
           selector: 'variable',
