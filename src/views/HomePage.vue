@@ -13,8 +13,8 @@
 
 <script setup lang="ts">
 import DemoList from '../components/DemoList.vue'
-const asdf11 = 123
-console.log(asdf11)
+const asdf = 123
+console.log(asdf)
 </script>
 
 <style scoped>
