@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-echo 22
 . "$(dirname -- "$0")/_/husky.sh"
+echo 22
 echo "test"
 npx lint-staged
