@@ -1,0 +1,31 @@
+{
+    "name": "webpack-learning-demo",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "webpack serve --config webpack.config.cjs",
+        "build": "webpack --config webpack.config.cjs",
+        "analyze": "cross-env ANALYZE=true webpack --config webpack.config.cjs"
+    },
+    "dependencies": {
+        "lodash": "^4.17.21",
+        "vue": "^3.5.17",
+        "vue-router": "^4.5.1"
+    },
+    "devDependencies": {
+        "@types/lodash": "^4.17.20",
+        "@vue/compiler-sfc": "^3.5.17",
+        "cross-env": "^7.0.3",
+        "css-loader": "^6.8.1",
+        "html-webpack-plugin": "^5.5.3",
+        "image-webpack-loader": "^8.1.0",
+        "style-loader": "^3.3.4",
+        "ts-loader": "^9.5.1",
+        "typescript": "^5.0.0",
+        "vue-loader": "^17.2.2",
+        "webpack": "^5.91.0",
+        "webpack-bundle-analyzer": "^4.10.2",
+        "webpack-cli": "^5.1.4",
+        "webpack-dev-server": "^4.15.1"
+    }
+}

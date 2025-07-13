@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Webpack Demo Showcase</title>
+    </head>
+    <body>
+        <div id="app"></div>
+        <!-- CDN 依赖自动注入 -->
+        <% if (htmlWebpackPlugin.options.cdnScripts) { %> <% htmlWebpackPlugin.options.cdnScripts.forEach(function(src) { %>
+        <script src="<%= src %>"></script>
+        <% }); %> <% } %>
+    </body>
+</html>
