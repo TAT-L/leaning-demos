@@ -27,7 +27,18 @@
 
 ### 4. husky install 的作用
 
-`husky install` 是 husky v6+ 初始化 Git 钩子的命令。它会在项目根目录下创建 `.husky` 文件夹，并配置 Git 的 `core.hooksPath`，让所有 Git 钩子（如 pre-commit）都在 `.husky` 目录下生效。
+`husky install` 是 husky v6+ 初始化 Git 钩子的命令。它会在项目根目录下创建 `.husky` 文件夹，并配置 Git 的 `core.hooksPath`，让所有 Git 钩子（如 pre-commit）都在 `.husky` 目录下生效，Git 就会忽略 hooks 目录，直接用 .husky 目录下的钩子文件。
+
+```javascript
+
+.husky/
+├── _/                # husky 内部辅助脚本目录（自动生成）
+│   └── husky.sh      # husky 的核心脚本（自动生成）
+├── pre-commit        # pre-commit 钩子脚本（你自定义/自动生成）
+├── pre-push          # pre-push 钩子脚本（可选）
+└── ...               # 其他 git 钩子（如 commit-msg 等，可选）
+
+```
 
 **为什么要加到 package.json 的 prepare 脚本？**
 这样每次 `npm install` 时都会自动初始化 husky，保证团队成员和 CI 环境都能自动获得钩子支持，无需手动执行 `husky install`。
