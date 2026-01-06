@@ -18,6 +18,14 @@ npm run dev
 
 访问 [http://localhost:5173](http://localhost:5173) 查看效果。
 
+## 启动后端（可选，用于数据持久化与多端共享）
+
+```bash
+npm run server
+```
+
+默认在 `http://localhost:3001` 启动一个简易后端（Express），用于持久化保存学习数据并允许局域网设备（如平板）访问共享数据。
+
 ## 目录结构
 
 -   `src/views/Home.vue`：首页，含项目介绍与 Demo 列表

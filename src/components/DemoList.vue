@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // 这里可以后续通过 props 或 API 获取 demo 列表
 const demos = [
-    { name: '基础表单', path: '/demo/form' },
+    { name: '英语句子翻译', path: '/demo/english' },
     { name: '自定义指令', path: '/demo/directive' },
     { name: '组合式 API 示例', path: '/demo/composition' }
     // 可继续添加更多 demo
